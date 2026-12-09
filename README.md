@@ -1,10 +1,6 @@
-<div align="center">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="90">
-
 # Hindi Character-Level Transformer
 
-**Build a tiny Hindi Language Model completely from scratch**  
+**Build a tiny Hindi Language Model completely from scratch**
 No Hugging Face · No pre-trained weights · Pure PyTorch + Devanagari
 
 <br>
@@ -13,8 +9,6 @@ No Hugging Face · No pre-trained weights · Pure PyTorch + Devanagari
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)
 ![Educational](https://img.shields.io/badge/Purpose-Educational-F59E0B?style=for-the-badge)
-
-</div>
 
 ---
 
@@ -63,7 +57,7 @@ Linear Head → Vocab Logits
 **Default config** (tiny & educational):
 
 | Parameter       | Value   |
-|-----------------|---------| 
+|-----------------|---------|
 | `d_model`       | 128     |
 | `n_heads`       | 8       |
 | `n_layers`      | 4       |
@@ -199,16 +193,9 @@ python generate.py --temperature 1.2 --top-k 20 --prompt "कल"
 
 ---
 
-<div align="center">
+## Author
 
-**Shivam Kumar**  
-AI/ML Engineer • Cybersecurity Enthusiast  
-Motihari, Bihar
+**Shivam Kumar**
+AI & Data Science | Cybersecurity
 
-[GitHub](https://github.com/shivamkumar98017) · [Instagram](https://www.instagram.com/shivamkumar98017/) · [LinkedIn](https://www.linkedin.com/in/shivam-kumar-b24677431/) · [X](https://x.com/shivamk344007) · [Email](mailto:shivamk34442@gmail.com)
-
-<br>
-
-<sub>Made with ❤️ for the Hindi NLP community</sub>
-
-</div>
+[GitHub](https://github.com/shivamkumar98017) · [LinkedIn](https://www.linkedin.com/in/shivam-kumar-b24677431/) · [Instagram](https://www.instagram.com/shivamkumar98017/)
