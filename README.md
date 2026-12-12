@@ -212,3 +212,26 @@ Motihari, Bihar
 <sub>Made with ❤️ for the Hindi NLP community</sub>
 
 </div>
+
+
+## Experimentation Guide
+
+Try changing one model setting at a time and observe its effect:
+
+- `d_model` — representation width.
+- `n_heads` — number of attention heads (must divide the model width).
+- `n_layers` — depth of the Transformer.
+- `max_length` — context length used by the model.
+- Sampling temperature and top-k — diversity of generated text.
+
+Keep the dataset and training settings fixed when comparing experiments. Record the configuration and loss so that results are easier to reproduce.
+
+## Scope and Limitations
+
+This is a small educational character-level language model, not a production Hindi assistant. Its output quality depends heavily on the small training corpus; fluent, factual, or general-purpose Hindi generation is not the goal of this project.
+
+## Further Reading
+
+- [Attention Is All You Need](https://arxiv.org/abs/1706.03762)
+- [PyTorch Documentation](https://pytorch.org/docs/stable/)
+- [Tiny GPT](https://github.com/shivamkumar98017/tiny-gpt) — a companion project for exploring GPT-style language modelling.
