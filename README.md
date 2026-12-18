@@ -18,6 +18,8 @@ No Hugging Face · No pre-trained weights · Pure PyTorch + Devanagari
 
 ---
 
+> **Note:** Some foundational concepts (Python, NumPy, etc.) that are intentionally not covered in this repository are explained in detail in the earlier repositories of this learning series. Refer to those so you don’t have to re-learn the same topics.
+
 A clean, educational implementation of a **decoder-only Transformer** trained to generate Hindi text one character at a time.
 
 Perfect for understanding how modern language models work under the hood — without any black-box libraries.
